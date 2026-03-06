@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "title": "The Art of Sushi Making",
+    "slug": "the-art-of-sushi-making",
+    "image": "/images/sushi-hero.jpg",
+    "category": "Food",
+    "date": "2024-05-20",
+    "readTime": 5,
+    "author": {
+      "name": "Chef Tanaka",
+      "avatar": "/placeholder-user.jpg"
+    },
+    "content": "Sushi making is a delicate art that has been perfected over centuries in Japan. It's more than just rolling rice and fish; it's a culinary experience that engages all the senses. In this post, we'll explore the history of sushi, the different types of sushi, and the key ingredients that make it so special. We'll also share some tips for making your own sushi at home."
+  },
+  {
+    "id": 2,
+    "title": "Exploring the Hidden Gems of Southeast Asia",
+    "slug": "exploring-hidden-gems-southeast-asia",
+    "image": "/images/travel-post.jpg",
+    "category": "Travel",
+    "date": "2024-05-15",
+    "readTime": 8,
+    "author": {
+      "name": "Alex Johnson",
+      "avatar": "/placeholder-user.jpg"
+    },
+    "content": "Southeast Asia is a region full of wonders, from ancient temples to pristine beaches. While popular destinations like Bali and Phuket are well-known, there are many hidden gems waiting to be discovered. In this post, we'll take you on a journey to some of the lesser-known but equally breathtaking places in Southeast Asia, including remote islands, secluded waterfalls, and charming local villages."
+  },
+  {
+    "id": 3,
+    "title": "A Deep Dive into Street Food Culture",
+    "slug": "deep-dive-street-food-culture",
+    "image": "/images/culture-post.jpg",
+    "category": "Culture",
+    "date": "2024-05-10",
+    "readTime": 6,
+    "author": {
+      "name": "Maria Garcia",
+      "avatar": "/placeholder-user.jpg"
+    },
+    "content": "Street food is the heart and soul of many cultures around the world. It's a reflection of the local history, traditions, and ingredients. In this post, we'll take a deep dive into the vibrant world of street food, from the bustling night markets of Taipei to the flavorful food stalls of Mexico City. We'll explore the social and cultural significance of street food and share some of the most iconic street food dishes you must try."
+  }
+]
